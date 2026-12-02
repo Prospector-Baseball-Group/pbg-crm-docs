@@ -45,6 +45,18 @@ If an Akron opportunity's Revenue tab still shows the old **Split revenue** view
 
 Tax and gratuity recalculate as you add and change lines. Select **Edit products** to change a saved event; the same editor opens.
 
+## When a partnership covers the Duck Club fee
+
+For an eligible Akron event, open **Revenue → Edit products** before preparing or sending the Event Agreement. Add **Duck Club Facility Fee - Partnership Covered** once and leave its price at **$0**. The agreement's itemized charges show that the partnership covers the facility fee.
+
+- If coverage pays for the entire room fee, remove the regular **Duck Club Facility Fee** line.
+- If the client owes part of the room fee, keep the regular line for the amount above the allowance. Keep catering and other separately billed products at their normal amounts.
+- Save the products and check the **Client total**. Use that total for the agreement and payment schedule. Record the actual partnership receipt on the partnership opportunity.
+
+If the client total is $0, leave the payment schedule empty. An event with no payment rows may show **Not Scheduled**. If an unpaid Balance was already on the schedule, remove it from the draft agreement. Ask Finance to review any payment with a receipt.
+
+Check eligibility and available coverage against the applicable partnership each season. Count each eligible event once using the covered product. Salesforce does not reserve or enforce a partnership's annual allowance.
+
 ## How each product starts: price basis
 
 Every product has a price basis that decides how it starts on a deal.
