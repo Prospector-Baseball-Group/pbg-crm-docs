@@ -41,6 +41,8 @@ On an Akron event with [products](../sales/event-products), the Usage Fee is the
 
 While the agreement is a Draft, saving products on the opportunity updates the Usage Fee. When there's a single unpaid Usage Fee Balance, it becomes the client total less the other payments. Otherwise, or when the Deposit already covers the new total, check the line at the top of **Scheduled Payments** and correct the terms yourself. After the agreement is out for signature or signed, product changes don't change its payments; Finalize Event bills or credits the difference after the event.
 
+For a [partnership-covered Duck Club fee](../sales/event-products#when-a-partnership-covers-the-duck-club-fee), apply coverage on the opportunity's **Revenue** tab before sending the agreement. Use **Scheduled Payments** for the remaining charges. A $0 client total requires no Deposit or Usage Fee Balance.
+
 ## Add or edit terms
 
 1. Open **Scheduled Payments**. The line at the top compares the Usage Fee with Deposit + Usage Fee Balance.
