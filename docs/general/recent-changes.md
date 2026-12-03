@@ -1,5 +1,9 @@
 # Recent changes and verification
 
+## December 2, 2026 — Salesforce design approach
+
+[How Salesforce changes are designed](./salesforce-design) explains how to weigh a shared change and where staff and the Salesforce Agent edit their working guide.
+
 ## November 9, 2026 — Native Business Account merging for managers
 
 Managers can now choose **Merge with another Account** from a Business Account’s action dropdown in **PBG Sales**, select the second business, and prepare the native comparison. The shortcut adds both Accounts to a Duplicate Record Set; managers then use **Compare and Merge**. The manual Duplicate Record Sets route remains available. The [merge guide](./merge-accounts) covers the full rule lookup, the required refresh after adding records, principal-record selection, and cases to send for review.

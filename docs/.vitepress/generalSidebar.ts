@@ -17,7 +17,7 @@ export const sharedGuides = {
 
 export const generalSidebar = [
   sharedGuides,
-  { text: 'REFERENCE', items: [{ text: 'Recent changes', link: '/general/recent-changes' }] },
+  { text: 'REFERENCE', items: [{ text: 'Salesforce design approach', link: '/general/salesforce-design' }, { text: 'Recent changes', link: '/general/recent-changes' }] },
   { text: 'SALES HANDBOOKS', items: [
     { text: 'Event Sales', link: '/event-sales/' },
     { text: 'Ticket Sales', link: '/ticket-sales/' },

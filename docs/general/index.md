@@ -18,6 +18,8 @@ Everyday Salesforce guidance for PBG staff across Event Sales, Ticket Sales, and
 
 App navigation, record types, and permissions can affect which controls you see. Each guide identifies where to check your access or follow a sales-specific process.
 
+[How Salesforce changes are designed](./salesforce-design) explains how to propose a shared change or document a club exception.
+
 ## Continue with your sales process
 
 - [Event Sales](/event-sales/): event opportunities, locations, holds, agreements, and event delivery.
