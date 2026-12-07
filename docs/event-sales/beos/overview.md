@@ -2,6 +2,10 @@
 
 A **Banquet Event Order (BEO)** gives the event team one operational plan for menus, rooms, timing, staffing, equipment, and service instructions. Usually, create it after the Event Agreement is signed. Existing event and agreement details are copied so you can complete the operating plan without entering everything again.
 
+## Lancaster events prepared in Toast
+
+Keep the operating BEO in Toast. To bring its food and beverage revenue into Salesforce, use **Link Toast order** on the opportunity’s **Revenue** tab. [Find the order number and preview revenue](./link-toast-order).
+
 ## Choose your starting point
 
 | Start from | What happens |

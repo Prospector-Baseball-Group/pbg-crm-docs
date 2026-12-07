@@ -1,5 +1,9 @@
 # Recent changes
 
+## December 7, 2026 — Lancaster Toast order lookup
+
+Lancaster event sellers can preview and link a Silverball or Catering order from the opportunity’s **Revenue** tab. A seller-context production walkthrough verified the lookup in **PBG Sales** and **Event Sales**, including a future event with an open check. The walkthrough stopped at the preview. Posting and revision handling have automated test coverage. [Link a Toast order in Lancaster](../beos/link-toast-order).
+
 ## November 9, 2026 — Event products, Next Step on the path, and loss reasons
 
 **Event products (Akron RubberDucks only).** Jacksonville and Lancaster keep the **Split revenue** view until their menus are set up.
