@@ -2,8 +2,8 @@
 
 Build an event's price from the club's menu of **event products** on the opportunity's **Revenue** tab. The products set the opportunity's Amount, the client total that's billed on the Payments tab, and the Usage Fee on the agreement.
 
-::: info Akron RubberDucks only, for now
-Event products are live for Akron (November 9, 2026). Jacksonville and Lancaster events keep the older **Split revenue** view on the Revenue tab until their menus are set up, and [Finalize Event](../operations/finalize-event#events-without-products) works as before for them.
+::: info Club-specific workflows
+This guide describes the Akron event product menu. For Lancaster catering orders prepared in Toast, use the **Revenue** tab in either sales app. [Link a Toast order in Lancaster](../beos/link-toast-order).
 :::
 
 These steps use the **PBG Sales** app.
