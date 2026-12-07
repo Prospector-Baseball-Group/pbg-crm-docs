@@ -1,5 +1,9 @@
 # Recent changes and verification
 
+## December 7, 2026 — Products required on partnership proposals
+
+All three clubs can use **Placeholder - Corporate Spend** for 2026 and 2027 proposals. Salesforce requires actual products before Verbal Agreement or Closed Won, including stage changes submitted through the API. Production checks confirmed the corporate allocation for all six club and season combinations and the stage blocks on both Opportunities and Agreements. See [Products on partnership proposals](./proposal-products) for the steps and how to correct an existing deal.
+
 ## November 18, 2026 — Product creation and category setup guide
 
 Added [Create a product and edit its categories](./create-product), linking to Agilitek’s product creation instructions and explaining the follow-up Product edit step. The guide distinguishes Reporting Category, Revenue Category, Finance Category, and product families.
