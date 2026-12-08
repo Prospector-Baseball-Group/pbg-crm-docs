@@ -25,7 +25,7 @@
 | Ticket Category | Broad offering; some older materials call this field Product. |
 | Ticket Product | Optional, specific ticket offering valid for the selected Division and category. |
 | Ticket Order | Imported purchase record from the ticketing data process. |
-| Matching Opportunity | Explicit link from a Ticket Order to its associated sale, set from the opportunity's Tickets.com Orders card. |
+| Opportunity (on a Ticket Order) | The Ticketing or Partnership deal linked to the order through the [Tickets.com Orders card](../customers/ticket-orders.md#link-your-tickets-com-orders). |
 | Pending link | A saved request to link a Tickets.com order that hasn't synced yet; it links when the order arrives. |
 | Payment Status | Where the deal's payments stand: Not Scheduled, Awaiting Ticket Order, Scheduled, Partially Paid, or Fully Paid. |
 | Ticketing Agreement | Customer details, payment schedule, and Adobe signature workflow for a Ticketing sale. |

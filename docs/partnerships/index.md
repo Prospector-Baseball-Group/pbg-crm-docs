@@ -10,6 +10,7 @@ Use these PBG guides for partnership workflows configured in Salesforce.
 | Create a partnership product and edit its categories | [Create a product and edit its categories](./create-product) |
 | Configure a product as Pass-Through or choose its revenue category | [Product revenue categories](./product-revenue-categories) |
 | Share an opportunity between sales reps | [Revenue splits](./opportunity-splits) |
+| Link a sponsor’s ticket purchase to its existing deal | [Link a Tickets.com order](/ticket-sales/customers/ticket-orders#link-your-tickets-com-orders) |
 | Schedule payments, record barter, or see what's owed | [Payments & barter](./payments) |
 | Understand when commission is earned | [Commission & revenue splits](/general/commission) |
 | Review what is available now | [Recent changes](./recent-changes) |
