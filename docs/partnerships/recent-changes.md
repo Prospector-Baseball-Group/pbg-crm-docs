@@ -1,5 +1,9 @@
 # Recent changes and verification
 
+## December 8, 2026 — Link sponsor ticket orders on a Partnership
+
+In **PBG Sales**, open the Partnership opportunity and select **Revenue → Tickets.com Orders**. Find the order by its Tickets.com ID, check the buyer and amount, and select **Link to this opportunity**. The card shows the linked order and its Tickets.com balance. [See the ticket order guide](/ticket-sales/customers/ticket-orders#link-your-tickets-com-orders).
+
 ## December 7, 2026 — Products required on partnership proposals
 
 All three clubs can use **Placeholder - Corporate Spend** for 2026 and 2027 proposals. Salesforce requires actual products before Verbal Agreement or Closed Won, including stage changes submitted through the API. Production checks confirmed the corporate allocation for all six club and season combinations and the stage blocks on both Opportunities and Agreements. See [Products on partnership proposals](./proposal-products) for the steps and how to correct an existing deal.

@@ -1,5 +1,9 @@
 # Recent changes and verification
 
+## December 8, 2026 — Link sponsor ticket orders on a Partnership
+
+In **PBG Sales**, open the Partnership opportunity and select **Revenue → Tickets.com Orders**. Find the order by its Tickets.com ID, check the buyer and amount, and select **Link to this opportunity**. The card shows the linked order and its Tickets.com balance. [See the ticket order guide](/ticket-sales/customers/ticket-orders#link-your-tickets-com-orders).
+
 ## November 9, 2026 — Next Step on the path and Why it was lost in Edit
 
 In **PBG Sales**, **Next Step** and **Follow-Up By** are key fields on the sales path at every open stage, and the **Edit** window has a **Next step** section while the deal is open. The **Why it was lost** section appears in **Edit** on any deal that isn't won, so you can close a deal lost and record its Loss Reason in one save. **Primary Objection** is for open deals. See [Move through sales stages](../sales/stages.md#close-lost) and [General recent changes](/general/recent-changes).
